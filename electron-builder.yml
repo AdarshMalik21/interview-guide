@@ -1,0 +1,6 @@
+appId: com.interviewguide.assistant
+productName: AI Desktop Assistant
+files:
+  - out/**/*
+win:
+  target: nsis
